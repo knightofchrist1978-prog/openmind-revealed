@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OPENMIND REVEALED</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">OPENMIND <span>REVEALED</span></div>
+    <input class="search" type="search" placeholder="Search OpenMind">
+    <nav><a href="#feed">Home</a><a href="#communities">Communities</a><a href="#profile">Profile</a></nav>
+  </header>
+  <main class="layout">
+    <aside class="sidebar">
+      <a href="#feed">News Feed</a><a href="#profile">My Profile</a><a href="#communities">Communities</a>
+      <a href="#messages">Messages</a><a href="#settings">Settings</a>
+      <p class="small">Speak openly. Treat others with respect.</p>
+    </aside>
+    <section class="feed" id="feed">
+      <h1>Your feed</h1>
+      <form id="postForm" class="composer">
+        <textarea id="postText" placeholder="What's on your mind?" required></textarea>
+        <div class="composer-bottom"><span class="small">Share your thoughts with the community.</span><button>Post</button></div>
+      </form>
+      <div id="posts">
+        <article class="post">
+          <div class="post-head"><div class="avatar">OR</div><div><strong>OpenMind Community</strong><div class="small">Welcome post · Demo</div></div></div>
+          <p>Welcome to OPENMIND REVEALED — a place to share ideas, ask questions, and have meaningful conversations.</p>
+          <div class="actions"><button class="like">♡ Like <b>0</b></button><button class="comment-toggle">Comment</button></div>
+          <div class="comments"></div>
+        </article>
+      </div>
+    </section>
+    <aside class="rightbar">
+      <section class="panel"><h3>Trending topics</h3><p>#OpenDiscussion</p><p>#IndependentThought</p><p>#Community</p></section>
+      <section class="panel" id="communities"><h3>Communities</h3><p>Photography World</p><p>Technology & Ideas</p><p>Current Events</p><p>DIY & Projects</p></section>
+      <section class="panel" id="messages"><h3>Messages</h3><p class="small">Messaging will be connected in a later version.</p></section>
+    </aside>
+  </main>
+  <footer>OPENMIND REVEALED · Early website prototype</footer>
+  <script src="app.js"></script>
+</body>
+</html>
